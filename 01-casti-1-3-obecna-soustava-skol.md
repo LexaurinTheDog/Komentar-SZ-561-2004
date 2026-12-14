@@ -131,7 +131,7 @@ Zásada rovného přístupu konkretizuje **čl. 3 odst. 1 LZPS** (zákaz diskrim
 
 1. **Personální rozsah** — zásada explicitně garantuje rovný přístup občanům ČR a občanům jiných členských států EU. Pro občany třetích zemí (cizince) upravuje přístup samostatně § 20, který diferencuje podle typu vzdělávání a typu pobytového oprávnění (k základnímu vzdělávání mají přístup všichni bez ohledu na status pobytu — § 20 odst. 2 písm. a).
 2. **Demonstrativní povaha výčtu** — formulace „jiného postavení občana" zakládá otevřený výčet. Ústavní soud v nálezu sp. zn. Pl. ÚS 5/16 (k tzv. inkluzivní novele) dovodil, že do zakázaných důvodů spadá i **zdravotní postižení** jakožto zvláštní podkategorie zdravotního stavu, což je jádro úpravy podpůrných opatření v § 16.
-3. **Vztah k zápisu do spádové školy (§ 36 odst. 5 a 7)** — zásada rovného přístupu zakládá nárok dítěte s trvalým pobytem ve spádovém obvodu na **přednostní přijetí** do spádové základní školy. Krajský soud opakovaně judikoval, že odmítnutí přijetí spádového dítěte z důvodu naplnění kapacity musí být odůvodněno objektivně zjištěnou kapacitou vyplývající ze školského rejstříku (NSS 9 As 95/2020).
+3. **Vztah k zápisu do spádové školy (§ 36 odst. 5 a 7)** — zásada rovného přístupu zakládá nárok dítěte s trvalým pobytem ve spádovém obvodu na **přednostní přijetí** do spádové základní školy. Krajský soud opakovaně judikoval, že odmítnutí přijetí spádového dítěte z důvodu naplnění kapacity musí být odůvodněno objektivně zjištěnou kapacitou vyplývající ze školského rejstříku.
 
 #### Zásada zohledňování vzdělávacích potřeb jednotlivce (odst. 1 písm. b)
 
@@ -186,7 +186,7 @@ Klasifikace vzdělávání jako **veřejné služby** má tři normativní dopad
 - *Komentované ustanovení:* § 2 odst. 1 písm. a) a b) — zásady rovného přístupu bez diskriminace a zohledňování vzdělávacích potřeb; odst. 3 — vzdělávání jako veřejná služba.
 - *Související ustanovení téhož zákona:* § 36 odst. 7 (přednost spádových dětí); § 16 (podpůrná opatření pro žáky se SVP); § 165 odst. 2 (rozhodování ředitele); § 183 (odvolání ke KÚ).
 - *Související předpisy:* zákon č. 198/2009 Sb., antidiskriminační zákon; čl. 3 odst. 1 a čl. 33 LZPS; zákon č. 500/2004 Sb., správní řád.
-- *Judikatura:* ÚS II.ÚS 2121/14 (preference co nejširšího vzdělávání); NSS 9 As 95/2020 (odmítnutí spádového dítěte pro kapacitu musí být objektivně doloženo rejstříkovou kapacitou); Pl. ÚS 5/16 (zdravotní postižení jako zakázaný diskriminační důvod).
+- *Judikatura:* ÚS II.ÚS 2121/14 (preference co nejširšího vzdělávání); Pl. ÚS 5/16 (zdravotní postižení jako zakázaný diskriminační důvod).
 
 **4. Subsumpce.** Znak „rovný přístup bez diskriminace" (písm. a): přednost spádových dětí (§ 36 odst. 7) je zákonný korelát rovnosti; přijetí nespádových dětí při současném odmítnutí spádového dítěte pro „kapacitu" je vnitřně rozporné — kapacita buď byla, nebo nebyla. Znak „zohledňování vzdělávacích potřeb" (písm. b): mentální postižení zakládá nárok na podpůrná opatření (§ 16), nikoli důvod k vyloučení. Splněno tedy není odůvodnění kapacitou; sporné (k prokázání) je, zda přijatá nespádová děti zaplnila právě ta místa, na něž měl nárok stěžovatel.
 
@@ -206,7 +206,7 @@ Klasifikace vzdělávání jako **veřejné služby** má tři normativní dopad
 
 **Checklist (advokát / soud / správní orgán / adresát normy):**
 - [ ] Je rozlišování mezi uchazeči/žáky opřeno o zákonné kritérium (spádovost, kapacita, předem zveřejněná kritéria), nebo o zakázaný diskriminační důvod?
-- [ ] Bylo odmítnutí pro kapacitu objektivně doloženo rejstříkovou kapacitou (NSS 9 As 95/2020)?
+- [ ] Bylo odmítnutí pro kapacitu objektivně doloženo rejstříkovou kapacitou?
 - [ ] Byly u žáka se SVP zváženy podpůrná opatření (§ 16) místo vyloučení?
 - [ ] Je napadené rozhodnutí přezkoumatelné správním soudem (vzdělávání jako veřejná služba, § 2 odst. 3)?
 
@@ -653,7 +653,7 @@ Odst. 7 zakládá **rezervaci výkonu pedagogické činnosti** pro osoby, které
 - *Komentované ustanovení:* § 7 odst. 1 (vzdělávací soustavu tvoří školy a školská zařízení podle zákona), odst. 3 (taxativní výčet druhů škol), odst. 6 (zápis do školského rejstříku jako podmínka výkonu činnosti), odst. 7 (vzdělávání zajišťují pedagogičtí pracovníci).
 - *Související ustanovení téhož zákona:* §§ 36-38 (plnění a alternativy PŠD); § 40-41 (individuální vzdělávání); §§ 141-159 (školský rejstřík); § 28 odst. 8 (vysvědčení jako veřejná listina); § 8a (ochrana označení).
 - *Související předpisy:* zákon č. 563/2004 Sb. o pedagogických pracovnících; čl. 33 odst. 1 a 2 LZPS.
-- *Judikatura:* k bezpodmínečnému přístupu k základnímu vzdělávání a k institucionalizaci ZV srov. NSS 8 As 198/2019; k odlišení vzdělávání od souvisejících služeb NSS 2 Aps 3/2010.
+- *Judikatura:* k odlišení vzdělávání od souvisejících služeb NSS 2 Aps 3/2010.
 
 **4. Subsumpce.** Znak „zápis do školského rejstříku" (§ 7 odst. 6): spolek zapsán není, tedy nevykonává činnost základní školy ve smyslu zákona. „Certifikáty" nejsou vysvědčením podle § 28 a nezakládají stupeň základního vzdělání (§ 45). Děti tak fakticky neplní povinnou školní docházku zákonnou formou (musely by být žáky zapsané školy nebo v režimu individuálního vzdělávání dle § 41 pod zapsanou kmenovou školou). Skutkově nesporné; právní kvalifikace jednoznačná.
 
@@ -1670,7 +1670,7 @@ Klíčovým ustanovením je **§ 20 odst. 2 písm. a)**: **přístup k základn�
 
 - naplňuje **čl. 28 Úmluvy o právech dítěte** (právo na základní vzdělání),
 - zajišťuje povinnou školní docházku i pro **děti v nelegálním pobytovém režimu**,
-- nepřipouští odmítnutí dítěte z důvodu chybějícího pobytového oprávnění (NSS 8 As 198/2019).
+- nepřipouští odmítnutí dítěte z důvodu chybějícího pobytového oprávnění.
 
 #### Prominutí přijímací zkoušky z češtiny (odst. 4-5)
 
@@ -1699,17 +1699,16 @@ Odst. 10 rozšiřuje povinnost zajistit jazykovou přípravu i na **cizince ze t
 - *Komentované ustanovení:* § 20 odst. 2 písm. a) — přístup k základnímu vzdělávání mají všechny děti bez ohledu na pobytový status; odst. 4-5 (prominutí přijímací zkoušky z češtiny pro děti vzdělávané v zahraničí); odst. 9-11 (jazyková příprava).
 - *Související ustanovení téhož zákona:* § 36 (povinná školní docházka, spádová škola); § 2 odst. 1 písm. a) (rovný přístup); § 16 (podpůrná opatření, jazyková podpora).
 - *Související předpisy:* čl. 28 Úmluvy o právech dítěte; čl. 33 odst. 1 LZPS; zákon č. 326/1999 Sb. o pobytu cizinců (status pobytu — relevantní jen pro jiné stupně než ZV).
-- *Judikatura:* NSS 8 As 198/2019 — nelze odmítnout dítě k základnímu vzdělávání z důvodu chybějícího pobytového oprávnění.
 
 **4. Subsumpce.** Znak „přístup k základnímu vzdělávání bez ohledu na pobytový status" (§ 20 odst. 2 písm. a): pobytový status je u základního vzdělávání irelevantní — přístup mají všechny děti pobývající na území ČR. Požadavek ředitele na doložení oprávnění nad 90 dnů se vztahuje na jiné stupně (SŠ, VOŠ, MŠ, ZUŠ, JŠ), nikoli na ZV. Podmínka pro odmítnutí ze ZV tak neexistuje; nepřijetí je nezákonné.
 
-**5. Řešení.** Děti musí být přijaty k základnímu vzdělávání bez ohledu na pobytový status (§ 20 odst. 2 písm. a; NSS 8 As 198/2019); odmítnutí je nezákonné a zároveň ohrožuje plnění povinné školní docházky. Pro jazykovou bariéru se uplatní bezplatná jazyková příprava (odst. 9-11) a podpůrná opatření (§ 16). Procesní kroky: odvolání proti nepřijetí ke krajskému úřadu, případně žaloba; současně zápis do spádové školy dle § 36. Riziko alternativního výkladu je nízké — pravidlo je jednoznačné a potvrzené judikaturou.
+**5. Řešení.** Děti musí být přijaty k základnímu vzdělávání bez ohledu na pobytový status (§ 20 odst. 2 písm. a); odmítnutí je nezákonné a zároveň ohrožuje plnění povinné školní docházky. Pro jazykovou bariéru se uplatní bezplatná jazyková příprava (odst. 9-11) a podpůrná opatření (§ 16). Procesní kroky: odvolání proti nepřijetí ke krajskému úřadu, případně žaloba; současně zápis do spádové školy dle § 36. Riziko alternativního výkladu je nízké — pravidlo je jednoznačné a potvrzené judikaturou.
 
 **6. Varianty.** (a) Kdyby šlo o přijetí ke střední škole nebo do mateřské školy, vyžadoval by se oprávněný pobyt nad 90 dnů nebo specifický status (azylant, žadatel o mezinárodní ochranu) — tam by odmítnutí bez oprávnění mohlo obstát. (b) Kdyby šlo o občana EU, měl by plný přístup ke všem stupňům za stejných podmínek jako občan ČR (odst. 1) a nárok na jazykovou přípravu (odst. 9).
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument pobytového režimu:* ředitel/úřad namítne nelegální pobyt rodiny. Neutralizace: § 20 odst. 2 písm. a) a NSS 8 As 198/2019 oddělují přístup k ZV od pobytového statusu; nelegální pobyt řeší cizinecké právo, ne odepření základního vzdělání dítěti.
+- *Protiargument pobytového režimu:* ředitel/úřad namítne nelegální pobyt rodiny. Neutralizace: § 20 odst. 2 písm. a) odděluje přístup k ZV od pobytového statusu; nelegální pobyt řeší cizinecké právo, ne odepření základního vzdělání dítěti.
 - *Protiargument kapacity/jazykové bariéry:* tvrzení o nemožnosti integrace. Neutralizace: jazyková bariéra se řeší jazykovou přípravou (odst. 9-11) a podpůrnými opatřeními (§ 16), nikoli nepřijetím.
 - *Slabé místo:* rozlišení režimů podle stupně vzdělávání (ZV bezpodmínečně vs. SŠ/MŠ podmíněně) bývá v praxi zaměňováno — je třeba přesně určit, o který stupeň jde.
 
