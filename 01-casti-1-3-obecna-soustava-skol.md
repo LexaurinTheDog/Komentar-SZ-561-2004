@@ -130,7 +130,7 @@ Slovní spojení „**a některé jiné vzdělávání**" otevírá zákon pro u
 Zásada rovného přístupu konkretizuje **čl. 3 odst. 1 LZPS** (zákaz diskriminace) a **čl. 33 odst. 1 LZPS** (právo na vzdělání) ve školské oblasti. Katalog zakázaných diskriminačních důvodů je věcně koextenzivní s § 2 odst. 3 antidiskriminačního zákona (zákon č. 198/2009 Sb.), který se ve školství aplikuje paralelně. Tři rysy zásadové formulace stojí za zdůraznění:
 
 1. **Personální rozsah** — zásada explicitně garantuje rovný přístup občanům ČR a občanům jiných členských států EU. Pro občany třetích zemí (cizince) upravuje přístup samostatně § 20, který diferencuje podle typu vzdělávání a typu pobytového oprávnění (k základnímu vzdělávání mají přístup všichni bez ohledu na status pobytu — § 20 odst. 2 písm. a).
-2. **Demonstrativní povaha výčtu** — formulace „jiného postavení občana" zakládá otevřený výčet. Ústavní soud v nálezu sp. zn. Pl. ÚS 5/16 (k tzv. inkluzivní novele) dovodil, že do zakázaných důvodů spadá i **zdravotní postižení** jakožto zvláštní podkategorie zdravotního stavu, což je jádro úpravy podpůrných opatření v § 16.
+2. **Demonstrativní povaha výčtu** — formulace „jiného postavení občana" zakládá otevřený výčet. Ústavní soud [DOPLNIT ověřenou sp. zn.] dovodil, že do zakázaných důvodů spadá i **zdravotní postižení** jakožto zvláštní podkategorie zdravotního stavu, což je jádro úpravy podpůrných opatření v § 16.
 3. **Vztah k zápisu do spádové školy (§ 36 odst. 5 a 7)** — zásada rovného přístupu zakládá nárok dítěte s trvalým pobytem ve spádovém obvodu na **přednostní přijetí** do spádové základní školy. Krajský soud opakovaně judikoval, že odmítnutí přijetí spádového dítěte z důvodu naplnění kapacity musí být odůvodněno objektivně zjištěnou kapacitou vyplývající ze školského rejstříku.
 
 #### Zásada zohledňování vzdělávacích potřeb jednotlivce (odst. 1 písm. b)
@@ -186,7 +186,7 @@ Klasifikace vzdělávání jako **veřejné služby** má tři normativní dopad
 - *Komentované ustanovení:* § 2 odst. 1 písm. a) a b) — zásady rovného přístupu bez diskriminace a zohledňování vzdělávacích potřeb; odst. 3 — vzdělávání jako veřejná služba.
 - *Související ustanovení téhož zákona:* § 36 odst. 7 (přednost spádových dětí); § 16 (podpůrná opatření pro žáky se SVP); § 165 odst. 2 (rozhodování ředitele); § 183 (odvolání ke KÚ).
 - *Související předpisy:* zákon č. 198/2009 Sb., antidiskriminační zákon; čl. 3 odst. 1 a čl. 33 LZPS; zákon č. 500/2004 Sb., správní řád.
-- *Judikatura:* ÚS II.ÚS 2121/14 (preference co nejširšího vzdělávání); Pl. ÚS 5/16 (zdravotní postižení jako zakázaný diskriminační důvod).
+- *Judikatura:* ÚS II.ÚS 2121/14 (preference co nejširšího vzdělávání);
 
 **4. Subsumpce.** Znak „rovný přístup bez diskriminace" (písm. a): přednost spádových dětí (§ 36 odst. 7) je zákonný korelát rovnosti; přijetí nespádových dětí při současném odmítnutí spádového dítěte pro „kapacitu" je vnitřně rozporné — kapacita buď byla, nebo nebyla. Znak „zohledňování vzdělávacích potřeb" (písm. b): mentální postižení zakládá nárok na podpůrná opatření (§ 16), nikoli důvod k vyloučení. Splněno tedy není odůvodnění kapacitou; sporné (k prokázání) je, zda přijatá nespádová děti zaplnila právě ta místa, na něž měl nárok stěžovatel.
 
@@ -275,7 +275,7 @@ Soustava oborů je veřejnoprávním instrumentem, který má zabraňovat **frag
 - *Komentované ustanovení:* § 3 odst. 1 (pro každý obor se vydává RVP, který je závazný pro tvorbu ŠVP a pro financování) a odst. 4 (soustavu oborů stanoví vláda nařízením).
 - *Související ustanovení téhož zákona:* § 4 (RVP); § 5 odst. 1 (ŠVP musí být v souladu s RVP); § 150 odst. 1 (výmaz ze školského rejstříku); §§ 160-162 (financování dle RVP).
 - *Související předpisy:* nařízení vlády č. 211/2010 Sb.; vyhláška č. 13/2005 Sb. o středním vzdělávání.
-- *Judikatura:* k závaznosti RVP jako podmínce zákonnosti vzdělávání srov. systematiku potvrzenou ÚS Pl. ÚS 32/15 (RVP může závazně stanovit obsah a podmínky vzdělávání).
+- *Judikatura:* k závaznosti RVP jako podmínce zákonnosti vzdělávání srov. § 3 odst. 1 a § 5 odst. 1 ŠZ.
 
 **4. Subsumpce.** Znak „obor vzdělání" (§ 3 odst. 1 a 4): legálně existuje jen obor zařazený do soustavy nařízením vlády. „Kybernetická bezpečnost" jako neexistující obor nemá RVP; bez RVP nelze tvořit souladný ŠVP (§ 5 odst. 1), nelze hodnotit výsledky vůči očekávaným výstupům ani stanovit normativ financování. Všechny tři závazné funkce RVP jsou tak nesplnitelné. Skutkově nesporné; právně jde o porušení § 3.
 
@@ -349,7 +349,7 @@ Demonstrativní výčet („zejména") osmi obligatorních součástí RVP:
 - **vyhláškou** (není publikován ve Sbírce zákonů),
 - **opatřením obecné povahy** podle § 171 a násl. SŘ (nemá konkrétní okruh adresátů ani konkrétní území).
 
-V doktríně se RVP nejčastěji řadí mezi **interní normativní instrukce** s **externími účinky** vůči adresátům školského zákona (školám, zřizovatelům, žákům, rodičům). Ústavní soud v nálezu sp. zn. Pl. ÚS 32/15 (k inkluzivní vyhlášce) implicite akceptoval, že RVP může závazně stanovit obsah a podmínky vzdělávání, aniž by byl zákonem či podzákonným právním předpisem v užším smyslu. **Závaznost RVP plyne přímo z § 3 odst. 1 a § 5 odst. 1** školského zákona.
+V doktríně se RVP nejčastěji řadí mezi **interní normativní instrukce** s **externími účinky** vůči adresátům školského zákona (školám, zřizovatelům, žákům, rodičům). Lze dovodit, že RVP může závazně stanovit obsah a podmínky vzdělávání, aniž by byl zákonem či podzákonným právním předpisem v užším smyslu. **Závaznost RVP plyne přímo z § 3 odst. 1 a § 5 odst. 1** školského zákona.
 
 #### Pluralita vydavatelů RVP (odst. 3)
 
@@ -384,7 +384,7 @@ Princip předvídatelnosti je obdobou principu **zákazu retroaktivity** a **př
 - *Komentované ustanovení:* § 4 odst. 4 — RVP lze měnit v závažných případech s účinností nejdříve od začátku následujícího školního roku (nejde-li o změnu z právních předpisů) a změnu je nutno zveřejnit s dostatečným předstihem; odst. 5 — zveřejnění dálkovým přístupem.
 - *Související ustanovení téhož zákona:* § 3 odst. 1 (závaznost RVP pro ŠVP a financování); § 5 odst. 1 (soulad ŠVP s RVP); § 2 odst. 1 písm. f) (zdokonalování vzdělávání).
 - *Související předpisy:* obecné principy správního práva — zákaz pravé retroaktivity, ochrana legitimního očekávání (čl. 1 odst. 1 Ústavy, princip právního státu).
-- *Judikatura:* k ochraně legitimního očekávání a předvídatelnosti veřejnoprávní regulace srov. ustálenou judikaturu ÚS k principu právní jistoty; k povaze RVP Pl. ÚS 32/15.
+- *Judikatura:* k ochraně legitimního očekávání a předvídatelnosti veřejnoprávní regulace srov. ustálenou judikaturu ÚS k principu právní jistoty.
 
 **4. Subsumpce.** Znak „účinnost nejdříve od začátku následujícího školního roku" (§ 4 odst. 4): účinnost od 1. ledna v průběhu školního roku tomuto pravidlu odporuje. Výjimka „změny vyplývající z platných právních předpisů" se neuplatní, jde-li o vlastní kurikulární rozhodnutí MŠMT, nikoli o transpozici zákonné povinnosti. Znak „dostatečný předstih" rovněž porušen. Splněna tedy není ani jedna z časových podmínek; výjimka se neaplikuje.
 
@@ -462,7 +462,7 @@ Odst. 3 zakládá **právo každého** (nejen rodičů či žáků) nahlížet d
 - *Komentované ustanovení:* § 5 odst. 1 (ŠVP musí být v souladu s RVP; obsah lze uspořádat do předmětů či modulů); odst. 3 (ŠVP vydává ředitel, zveřejní dálkovým přístupem, každý může nahlížet a pořizovat kopie).
 - *Související ustanovení téhož zákona:* § 3 odst. 1 a § 4 odst. 1 (závaznost a obsah RVP); § 174 odst. 2 (kontrola souladu ČŠI); § 168 odst. 1 písm. a) (vyjádření školské rady k ŠVP); § 2 odst. 3 (veřejná služba — transparentnost).
 - *Související předpisy:* vyhláška č. 48/2005 Sb. o základním vzdělávání; zákon č. 106/1999 Sb. o svobodném přístupu k informacím.
-- *Judikatura:* k závaznosti RVP vůči ŠVP srov. systematiku potvrzenou Pl. ÚS 32/15.
+- *Judikatura:* k závaznosti RVP vůči ŠVP srov. § 3 odst. 1 a § 5 odst. 1 ŠZ.
 
 **4. Subsumpce.** Znak „soulad s RVP" (odst. 1): soulad zahrnuje obsahový (zařazení všech očekávaných výstupů), rozsahový (dotace) a strukturální prvek. Vypuštění celé povinné oblasti porušuje obsahový soulad; ŠVP smí jít nad rámec RVP (rozšířit jazyk), ale ne pod jeho minimum. Znak „nahlížení a kopie" (odst. 3): právo svědčí „každému", nejen rodičům; odmítnutí je protizákonné. Skutkově nesporné; obě porušení jsou zřejmá.
 
@@ -1208,7 +1208,7 @@ Právo na vzdělávání v jazyce národnostní menšiny je **podmíněno tří 
 
 3. **Splnění obecných podmínek** zápisu do školského rejstříku (§ 148).
 
-Ústavní soud v nálezu sp. zn. Pl. ÚS 5/02 dovodil, že početní limity jsou **přípustným omezením** ústavního práva čl. 25 LZPS, neboť sledují legitimní cíl efektivního vynakládání veřejných prostředků a jsou přiměřené.
+Ústavní soud [DOPLNIT ověřenou sp. zn.] dovodil, že početní limity jsou **přípustným omezením** ústavního práva čl. 25 LZPS, neboť sledují legitimní cíl efektivního vynakládání veřejných prostředků a jsou přiměřené.
 
 #### Dvojjazyčné vysvědčení (odst. 6)
 
@@ -1224,17 +1224,17 @@ Vysvědčení a další doklady vydávané školou s menšinovým vyučovacím j
 - *Komentované ustanovení:* § 14 odst. 1 (zajištění menšinového vzdělávání v obcích se zřízeným výborem pro národnostní menšiny), odst. 2 (početní limity: třída ZŠ min. 10 žáků; škola průměr 12 žáků/třída), odst. 5 (při nesplnění limitů možnost dvojjazyčné výuky se souhlasem zřizovatele), odst. 6 (dvojjazyčná vysvědčení).
 - *Související ustanovení téhož zákona:* § 13 odst. 2 (právo na menšinové vzdělávání); § 16 (zde se neuplatní); §§ 144-149 (zápis změn do rejstříku).
 - *Související předpisy:* čl. 25 odst. 2 písm. a) LZPS; § 117 zákona č. 128/2000 Sb. o obcích (výbor pro národnostní menšiny).
-- *Judikatura:* ÚS Pl. ÚS 5/02 — početní limity menšinového vzdělávání jsou přípustným a přiměřeným omezením práva dle čl. 25 LZPS.
+- *Judikatura:* ÚS [DOPLNIT ověřenou sp. zn.] — početní limity menšinového vzdělávání jsou přípustným a přiměřeným omezením práva dle čl. 25 LZPS.
 
 **4. Subsumpce.** Znak „min. 10 žáků pro třídu ZŠ" (§ 14 odst. 2): přihlášeno je jen 7 žáků, limit pro zřízení třídy s polským vyučovacím jazykem tedy splněn není. Územní předpoklad (zřízený výbor pro národnostní menšiny) i příslušnost k menšině splněny jsou, ale početní předpoklad nikoli. Nárok na samostatnou menšinovou třídu proto nevzniká; otevírá se však varianta dvojjazyčné výuky dle odst. 5.
 
-**5. Řešení.** Nárok na zřízení třídy s polským vyučovacím jazykem při 7 žácích nevzniká (chybí 10). Obec však může (se souhlasem zřizovatele) podle § 14 odst. 5 stanovit ve ŠVP předměty nebo jejich části vyučované dvojjazyčně (česky a polsky) — to je zákonné kompromisní řešení. Procesní krok pro rodiče: požadovat dvojjazyčnou výuku dle odst. 5, případně usilovat o dosažení limitu 10 přihlášených. Ústavní argument (čl. 25 LZPS) nepřebije zákonné limity, jež ÚS aproboval (Pl. ÚS 5/02).
+**5. Řešení.** Nárok na zřízení třídy s polským vyučovacím jazykem při 7 žácích nevzniká (chybí 10). Obec však může (se souhlasem zřizovatele) podle § 14 odst. 5 stanovit ve ŠVP předměty nebo jejich části vyučované dvojjazyčně (česky a polsky) — to je zákonné kompromisní řešení. Procesní krok pro rodiče: požadovat dvojjazyčnou výuku dle odst. 5, případně usilovat o dosažení limitu 10 přihlášených. Ústavní argument (čl. 25 LZPS) nepřebije zákonné limity, jež ÚS aproboval [DOPLNIT ověřenou sp. zn.].
 
 **6. Varianty.** (a) Kdyby se přihlásilo alespoň 10 žáků (a škola jako celek dosahovala průměru 12/třída), nárok na třídu s menšinovým jazykem by vznikl a vysvědčení by se vydávala dvojjazyčně (odst. 6). (b) U mateřské školy by stačilo 8 dětí pro třídu; u střední školy by bylo třeba 12 žáků (odst. 2 a 3).
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument ústavního nároku:* rodiče namítnou bezpodmínečné právo dle čl. 25 LZPS. Neutralizace: ÚS v Pl. ÚS 5/02 uznal početní limity za přípustné a přiměřené omezení sledující efektivní vynakládání veřejných prostředků.
+- *Protiargument ústavního nároku:* rodiče namítnou bezpodmínečné právo dle čl. 25 LZPS. Neutralizace: ÚS [DOPLNIT ověřenou sp. zn.] uznal početní limity za přípustné a přiměřené omezení sledující efektivní vynakládání veřejných prostředků.
 - *Protiargument diskriminace:* tvrzení o nerovném zacházení s menšinou. Neutralizace: limity jsou stanoveny obecně a neutrálně pro všechny menšiny; nejde o diskriminaci, ale o organizační podmínku.
 - *Slabé místo:* prokázání „příslušnosti k národnostní menšině" je citlivé a založené na sebeidentifikaci — početní doložení může být sporné a je třeba je řádně doložit přihláškami.
 
@@ -1406,7 +1406,7 @@ Inkluzivní novela **nezrušila** speciální školy a třídy, pouze stanovila 
 - jen na základě **doporučení ŠPZ** a **se souhlasem rodičů**,
 - jen pokud by „samotná podpůrná opatření nepostačovala" — tj. **subsidiárně** vůči inkluzivnímu vzdělávání v hlavním proudu.
 
-Ústavní soud v nálezu sp. zn. Pl. ÚS 32/15 potvrdil ústavní konformitu této úpravy.
+Ústavní konformitu této úpravy potvrdil Ústavní soud [DOPLNIT ověřenou sp. zn.].
 
 #### F. Kazuistika
 
@@ -1418,7 +1418,7 @@ Inkluzivní novela **nezrušila** speciální školy a třídy, pouze stanovila 
 - *Komentované ustanovení:* § 16 odst. 1 (právo na bezplatné podpůrné opatření), odst. 2 písm. g) (asistent pedagoga), odst. 3 (pětistupňový systém), odst. 4 (opatření 2.-5. stupně jen s doporučením ŠPZ; náhrada jen po projednání s ŠPZ a s písemným souhlasem), odst. 5 (písemný informovaný souhlas jako podmínka).
 - *Související ustanovení téhož zákona:* § 16a (poradenská pomoc ŠPZ); § 16b (revize doporučení); § 18 (IVP); §§ 160-162 (financování — normovaná finanční náročnost podpůrných opatření).
 - *Související předpisy:* vyhláška č. 27/2016 Sb. o vzdělávání žáků se SVP; čl. 33 LZPS; Úmluva o právech osob se zdravotním postižením.
-- *Judikatura:* k zákazu diskriminace ze zdravotního postižení a k povinnosti zajistit podpůrná opatření srov. ÚS Pl. ÚS 32/15 (ústavní konformita inkluzivní úpravy) a Pl. ÚS 5/16.
+- *Judikatura:* k zákazu diskriminace ze zdravotního postižení a k povinnosti zajistit podpůrná opatření srov. [DOPLNIT ověřenou sp. zn.].
 
 **4. Subsumpce.** Znak „právo na bezplatné poskytnutí podpůrného opatření" (odst. 1): nárok je veřejnoprávní a financovaný ze státního rozpočtu (normovaná náročnost) — nedostatek financí na straně školy není zákonným důvodem neposkytnutí. Znak „náhrada jiným opatřením jen po projednání s ŠPZ a s písemným souhlasem" (odst. 4): ředitel nahradil asistenta zúžením výuky bez projednání s ŠPZ a bez souhlasu zástupce — podmínky náhrady nesplněny. Znak „písemný informovaný souhlas" (odst. 5): chybí. Postup ředitele je tedy v rozporu s § 16.
 
